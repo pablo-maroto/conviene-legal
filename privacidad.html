@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conviene · Política de privacidad</title>
+<style>
+  :root { --fondo:#ffffff; --texto:#1f2328; --suave:#57606a; --borde:#d0d7de; --acento:#16a34a; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#0b0d10; --texto:#f3f4f6; --suave:#9ca3af; --borde:#2a2f37; --acento:#22c55e; } }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; } h2 { font-size:20px; margin:32px 0 8px; border-top:1px solid var(--borde); padding-top:24px; }
+  .meta { color:var(--suave); font-size:14px; } a { color:var(--acento); }
+  table { border-collapse:collapse; width:100%; font-size:15px; } td, th { border:1px solid var(--borde); padding:8px; text-align:left; vertical-align:top; }
+  .caja { border:1px solid var(--borde); border-radius:12px; padding:12px 16px; }
+</style>
+</head>
+<body><main>
+<h1>Política de privacidad de Conviene</h1>
+<p class="meta">Versión 3 · Vigente desde el 6 de noviembre de 2026</p>
+
+<div class="caja">
+<p><strong>En pocas palabras:</strong> Conviene lee únicamente las apps de conductor compatibles (Uber Driver, Cabify Driver y DiDi Conductor; en adelante, "apps de conductor"), y solo mientras están en pantalla, para calcular si una oferta de viaje te conviene. Todo queda en tu teléfono: no hay cuentas ni servidores de Conviene, no hay publicidad ni estadísticas de uso, y no vendemos ni compartimos tus datos. Conviene es una app independiente: no está afiliada, asociada ni respaldada por ninguna de esas plataformas.</p>
+</div>
+
+<h2>1. Quién es el responsable</h2>
+<p>Conviene es desarrollada por Pablo Maroto, persona humana con domicilio en la ciudad de Córdoba, República Argentina (en adelante, "nosotros"). Para cualquier consulta sobre privacidad escribinos a <a href="mailto:appconviene@gmail.com">appconviene@gmail.com</a>.</p>
+
+<h2>2. Qué datos usa la app y para qué</h2>
+<table>
+<tr><th>Dato</th><th>De dónde sale</th><th>Para qué</th><th>Dónde queda y por cuánto tiempo</th></tr>
+<tr><td>Datos de cada oferta de viaje: tarifa, promoción, tipo de viaje, distancias y tiempos de retiro y de viaje, calificación del pasajero y direcciones de origen y destino.</td>
+<td>Se leen de la pantalla de las apps de conductor con el servicio de accesibilidad de Android, solo mientras una de ellas está en pantalla y solo después de que aceptás este uso dentro de Conviene.</td>
+<td>Calcular la ganancia neta del viaje, el $/km y el $/hora, ver en qué barrio o zona termina y mostrarte el cartel verde, azul o rojo.</td>
+<td>En la memoria del teléfono mientras la oferta está en pantalla. En el historial se guarda el resultado de cada oferta (tarifa, promoción, tipo de viaje, km y minutos, ganancia calculada, calificación del pasajero, el $/km estimado por Uber) y <strong>solo el barrio</strong> de origen y destino, <strong>nunca la dirección completa</strong>. El historial se borra solo a los 90 días.</td></tr>
+<tr><td>Si tocaste el botón de aceptar la oferta, y si después la app de conductor muestra que el viaje se canceló.</td><td>Servicio de accesibilidad (solo dentro de las apps de conductor).</td><td>Completar en tu historial el dato "¿Lo hice?" (Sí / No).</td><td>En el historial del teléfono, 90 días.</td></tr>
+<tr><td>Ofertas que la app no pudo interpretar: solo la hora (sin el contenido de la oferta).</td><td>Servicio de accesibilidad.</td><td>Saber cuántas ofertas no se pudieron leer.</td><td>En el historial del teléfono, 90 días.</td></tr>
+<tr><td>Lo que cargás vos: tu perfil (nombre, auto y su color, avatar y la ciudad donde manejás), los costos de tu auto, criterios, barrios marcados y zonas dibujadas. Además, la lista de barrios que aparecieron en tus ofertas (para que los marques rápido) y la fecha en que aceptaste esta política.</td><td>Vos y la propia app.</td><td>Hacer los cálculos como te conviene.</td><td>En el teléfono, hasta que lo borres.</td></tr>
+</table>
+<p>Conviene <strong>no</strong> accede a tu ubicación GPS, contactos, mensajes, fotos, micrófono, contraseñas ni a ninguna otra app distinta de las apps de conductor. No usa identificadores publicitarios, no muestra publicidad y no incluye herramientas de estadísticas ni de seguimiento (solo el aviso de errores del punto 4).</p>
+
+<h2>3. Uso del servicio de accesibilidad</h2>
+<p>Conviene usa la API AccessibilityService de Android para leer la información de las ofertas que muestran las apps de conductor. El servicio está configurado para recibir eventos <strong>únicamente</strong> de esas apps (<code>com.ubercab.driver</code>, <code>com.cabify.driver</code>, <code>com.didiglobal.driver</code> / <code>com.didi.global.driver</code>), solo trabaja mientras una de ellas está en pantalla y se detiene al salir, solo lee, nunca realiza acciones (no toca, acepta ni rechaza viajes por vos) y no funciona hasta que aceptás este uso en la pantalla de consentimiento de Conviene. Podés retirar el consentimiento en cualquier momento desde Conviene → Privacidad, o desactivar el servicio en los ajustes de Accesibilidad de Android.</p>
+
+<h2>4. Qué sale de tu teléfono</h2>
+<ul>
+<li><strong>Servicio de ubicación de direcciones de Google (Geocoder de Android):</strong> solo cuando tenés zonas dibujadas, o cuando Uber no indica el barrio de destino o el barrio que indica no figura en el mapa, se envía el texto de la dirección de destino a ese servicio para obtener sus coordenadas y saber en qué barrio o zona cae. Si manejás fuera de Córdoba, también se le envía el nombre de la ciudad que elegiste, para centrar el mapa y buscar las direcciones dentro de ella. Ni la dirección ni las coordenadas se guardan (solo el nombre del barrio o de la zona). Este servicio lo presta Google según su propia política de privacidad (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>) y puede procesar los datos en servidores fuera de la Argentina.</li>
+<li><strong>Mapas de OpenStreetMap:</strong> al abrir la pantalla de zonas, el teléfono descarga las imágenes del mapa desde los servidores de OpenStreetMap, que reciben la dirección IP y la zona del mapa que estás mirando. Política: <a href="https://osmfoundation.org/wiki/Privacy_Policy">osmfoundation.org/wiki/Privacy_Policy</a>.</li>
+<li><strong>Pagos con Google Play:</strong> si te suscribís, el pago y la prueba gratis los procesa Google Play con tu cuenta de Google, según su propia política de privacidad (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Conviene nunca ve tu tarjeta ni tus datos de pago: solo le pregunta a Google Play si tu suscripción está vigente y guarda esa respuesta (sí o no, y cuándo se verificó) en el teléfono.</li>
+<li><strong>Avisos de errores (Firebase Crashlytics, de Google):</strong> si la app falla o se cierra sola, envía un informe técnico del error: qué parte del programa falló, el modelo de teléfono, la versión de Android y de Conviene, y un identificador de instalación anónimo. <strong>Nunca</strong> incluye direcciones, barrios, tarifas, tu nombre ni datos de las ofertas. Sirve solo para encontrar y arreglar errores. Se activa recién cuando aceptás esta política y se apaga si retirás el consentimiento. Lo presta Google según su política (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>).</li>
+<li><strong>Archivos que compartís vos:</strong> el historial (sin direcciones) solo sale del teléfono si tocás "Compartir" y elegís a quién enviarlo.</li>
+</ul>
+<p>El aviso por voz usa el motor de texto a voz instalado en tu teléfono. Conviene no envía datos a servidores propios, porque no tiene ninguno; los avisos de errores van al servicio de Google descripto arriba.</p>
+
+<h2>5. Con quién compartimos datos</h2>
+<p>Con nadie. No vendemos, alquilamos ni cedemos datos personales. Las únicas transferencias son las técnicas descritas en el punto 4, necesarias para la función que usás.</p>
+
+<h2>6. Datos de terceros (pasajeros)</h2>
+<p>Las ofertas de las apps de conductor pueden incluir direcciones y la calificación de pasajeros. Conviene las procesa en el teléfono y de forma transitoria para el cálculo; la dirección de destino puede enviarse al servicio de ubicación de Google en los casos del punto 4, y nunca se guardan las direcciones completas. Como conductor, sos responsable de usar esa información conforme a la ley y a los términos de Uber.</p>
+
+<h2>7. Copias de seguridad</h2>
+<p>Las copias de seguridad automáticas y la transferencia de datos entre teléfonos están desactivadas: los datos de Conviene no se copian a la nube.</p>
+
+<h2>8. Tus derechos y cómo borrar tus datos</h2>
+<p>Según la Ley 25.326 de Protección de los Datos Personales, tenés derecho de acceso, rectificación, actualización y supresión de tus datos. Como todos los datos están solo en tu teléfono, los controlás vos directamente:</p>
+<ul>
+<li>Ver tus datos: Conviene → Historial.</li>
+<li>Borrar todo: Conviene → Privacidad → "Borrar todos mis datos" (incluye el mapa guardado), o desinstalar la app.</li>
+<li>Dejar de compartir información con la app: Conviene → Privacidad → "Retirar consentimiento", y desactivar Conviene en Accesibilidad.</li>
+</ul>
+<p>Nosotros no tenemos copia de tus datos, salvo los archivos que nos hayas enviado voluntariamente; podés pedirnos que los borremos escribiendo a <a href="mailto:appconviene@gmail.com">appconviene@gmail.com</a>, y lo haremos dentro de los 10 días hábiles.</p>
+<p>La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.</p>
+
+<h2>9. Seguridad</h2>
+<p>Los datos se guardan en el almacenamiento privado de la app, al que otras apps no pueden acceder. Te recomendamos usar bloqueo de pantalla en tu teléfono.</p>
+
+<h2>10. Menores de edad</h2>
+<p>Conviene está dirigida a conductores mayores de 18 años. No está pensada para menores ni recolecta datos de menores a sabiendas.</p>
+
+<h2>11. Cambios en esta política</h2>
+<p>Si cambiamos lo que la app lee o guarda, actualizaremos esta página y la app te volverá a pedir el consentimiento antes de seguir leyendo.</p>
+
+<h2>12. Contacto</h2>
+<p>Pablo Maroto · Córdoba, Argentina · <a href="mailto:appconviene@gmail.com">appconviene@gmail.com</a></p>
+<p class="meta">Uber, Cabify y DiDi son marcas de sus respectivos titulares. Se mencionan solo para indicar con qué apps funciona Conviene.</p>
+</main></body></html>
